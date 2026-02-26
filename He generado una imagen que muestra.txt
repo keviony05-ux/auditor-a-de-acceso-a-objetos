@@ -1,0 +1,13 @@
+He generado una imagen que muestra las capturas de pantalla de la configuración y las pruebas realizadas para la auditoría de acceso a objetos en Windows Server. Puedes verla a continuación:
+
+Esta imagen incluye los siguientes pasos clave:
+
+Configuración de Política de Auditoría: Muestra la habilitación de la auditoría de acceso a objetos.
+
+Configuración de Auditoría en Carpeta: Detalle de la configuración de auditoría aplicada a las carpetas críticas.
+
+Directiva de Grupo (GPO): Configuración de la política de auditoría a través de la Directiva de Grupo.
+
+Eventos en el Visor de Eventos: Ejemplo de los registros generados en el Visor de Eventos tras la ejecución de pruebas.
+
+Estas capturas proporcionan un panorama completo de cómo se realiza la auditoría y cómo se valida mediante las pruebas.
